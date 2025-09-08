@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: mop-cli
+  description: managed observability platform - cli
+  labels:
+    example.com/custom: custom_label_value
+  tags:
+    - golang
+  links:
+    - url: https://github.com/gudo11y/mop-cli
+      title: GitHub
+      icon: github
+      type: github
+spec:
+  type: service
+  lifecycle: production
+  owner: gudo11y
+  system: mop
