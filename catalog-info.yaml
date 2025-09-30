@@ -3,6 +3,10 @@ kind: Component
 metadata:
   name: mop-cli
   description: managed observability platform - cli
+  annotations:
+    backstage.io/kubernetes-id: mop-cli
+    backstage.io/kubernetes-namespace: default
+    backstage.io/kubernetes-label-selector: 'app=mop-cli'
   labels:
     example.com/custom: custom_label_value
   tags:
